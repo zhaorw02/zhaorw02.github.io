@@ -1,0 +1,2 @@
+Model, Data, Feishu and BibTeX: RDT2 project page assets, https://github.com/rdt-robotics/rdt2
+GitHub, Twitter, Discord and PDF: Font Awesome Free 6 SVG icons, https://github.com/FortAwesome/Font-Awesome; icons licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Original notices retained inside SVG files.
